@@ -15,7 +15,7 @@ class CNN(nn.Module):
         )
 
         self.classifier = nn.Sequential(
-            nn.Flatten(), nn.Linear(32 * 5 * 5, 128), nn.ReLU(), nn.Linear(128, 10)
+            nn.Flatten(), nn.Linear(32 * 5 * 5, 128), nn.ReLU(), nn.Dropout(p=0.3), nn.Linear(128, 10)
         )
 
     def forward(self, x):

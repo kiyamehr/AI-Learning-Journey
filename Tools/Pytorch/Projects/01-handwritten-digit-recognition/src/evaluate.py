@@ -28,7 +28,7 @@ test_loader = DataLoader(
 
 model = CNN()
 
-model.load_state_dict(torch.load('./models/mnist_cnn_bs64_lr0.001_ep10.pth', weights_only=True))
+model.load_state_dict(torch.load('./models/mnist_cnn_bs64_lr0.001_ep10_wdropout.pth', weights_only=True))
 
 
 model.eval()

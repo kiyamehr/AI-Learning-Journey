@@ -67,6 +67,6 @@ for epoch in range(EPOCHS):
     print(f"\nEpoch Loss: {epoch_loss:.4f}")
     
 
-MODEL_NAME = f"mnist_cnn_bs{BATCH_SIZE}_lr{LEARNING_RATE}_ep{EPOCHS}.pth"
+MODEL_NAME = f"mnist_cnn_bs{BATCH_SIZE}_lr{LEARNING_RATE}_ep{EPOCHS}_wdropout.pth"
 
 torch.save(model.state_dict(), f"models/{MODEL_NAME}")
