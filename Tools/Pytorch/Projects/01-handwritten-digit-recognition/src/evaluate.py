@@ -11,13 +11,13 @@ BATCH_SIZE = 64
 EPOCHS = 10
 LEARNING_RATE = 0.001
 
-transform = transforms.ToTensor()
+test_transform = transforms.ToTensor()
 
 test_dataset = datasets.MNIST(
     root="./data",
     train=False,
     download=False,
-    transform=transform
+    transform=test_transform
 )
 
 test_loader = DataLoader(

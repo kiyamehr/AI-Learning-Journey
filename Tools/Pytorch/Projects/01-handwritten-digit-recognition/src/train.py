@@ -11,13 +11,21 @@ BATCH_SIZE = 64
 EPOCHS = 10
 LEARNING_RATE = 0.001
 
-transform = transforms.ToTensor()
+train_transform = transforms.Compose([
+    transforms.RandomRotation(degrees=10),
+    transforms.RandomAffine(
+        degrees=0,
+        translate=(0.1, 0.1),
+        scale=(0.9, 1.1)
+    ),
+    transforms.ToTensor(),
+])
 
 train_dataset = datasets.MNIST(
     root="./data",
     train=True,
     download=False,
-    transform=transform
+    transform=train_transform
 )
 
 train_loader = DataLoader(
@@ -67,6 +75,6 @@ for epoch in range(EPOCHS):
     print(f"\nEpoch Loss: {epoch_loss:.4f}")
     
 
-MODEL_NAME = f"mnist_cnn_bs{BATCH_SIZE}_lr{LEARNING_RATE}_ep{EPOCHS}_wdropout.pth"
+MODEL_NAME = f"mnist_cnn_bs{BATCH_SIZE}_lr{LEARNING_RATE}_ep{EPOCHS}_waugmentation.pth"
 
 torch.save(model.state_dict(), f"models/{MODEL_NAME}")
