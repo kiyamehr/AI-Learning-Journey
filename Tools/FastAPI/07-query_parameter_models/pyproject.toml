@@ -1,0 +1,22 @@
+[project]
+name = "07-query-parameter-models"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "kiyamehr", email = "kiamehrmoradii@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]>=0.168.1",
+]
+
+[project.scripts]
+07-query-parameter-models = "_07_query_parameter_models:main"
+
+[tool.uv.build-backend]
+module-name = "_07_query_parameter_models"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
