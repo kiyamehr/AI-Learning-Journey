@@ -1,0 +1,27 @@
+[project]
+name = "08-multiple-parameters"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "kiyamehr", email = "kiamehrmoradii@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]>=0.168.3",
+]
+
+[project.scripts]
+08-multiple-parameters = "_08_multiple_parameters:main"
+
+[tool.uv.build-backend]
+module-name = "_08_multiple_parameters"
+
+[tool.uv.workspace]
+members = [
+    "08-multiple_parameters",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
