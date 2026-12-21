@@ -1,0 +1,22 @@
+[project]
+name = "14-cookie-header-parameter-models"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "kiyamehr", email = "kiamehrmoradii@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]>=0.168.4",
+]
+
+[project.scripts]
+14-cookie-header-parameter-models = "_14_cookie_header_parameter_models:main"
+
+[tool.uv.build-backend]
+module-name = "_14_cookie_header_parameter_models"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
