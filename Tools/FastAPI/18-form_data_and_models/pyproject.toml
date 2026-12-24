@@ -1,0 +1,8 @@
+[project]
+name = "18-form-data-and-models"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]>=0.168.4",
+    "python-multipart>=0.0.37",
+]
