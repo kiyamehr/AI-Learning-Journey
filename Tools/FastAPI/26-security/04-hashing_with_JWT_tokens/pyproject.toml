@@ -1,0 +1,10 @@
+[project]
+name = "04-hashing-with-jwt-tokens"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "pwdlib[argon2]>=0.4.2",
+    "pydlib[argon2]>=0.3.2",
+    "pyjwt>=2.15.1",
+    "python-multipart>=0.0.37",
+]
